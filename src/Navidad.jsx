@@ -136,7 +136,7 @@ function Navidad() {
       </main>
 
       <footer className="pie">
-        <p>Nombre Completo</p>
+        <p>Cristopher Alexis Yujra Ticona</p>
       </footer>
     </div>
   )
